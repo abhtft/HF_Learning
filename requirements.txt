@@ -3,6 +3,7 @@ datasets>=2.14.5
 accelerate>=0.27.4
 evaluate>=0.4.0
 huggingface-hub[simple]>=0.16.4
+#diffusers
 
 
 

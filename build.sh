@@ -6,7 +6,6 @@ python -m venv venv && source venv/bin/activate
 pip install transformers datasets accelerate evaluate
 
 
-
 python.exe -m pip install --upgrade pip
 
 # optional for tokenizers speed and more backends:
@@ -43,7 +42,9 @@ hf auth login
 
 # (venv) D:\Github_Codes\Huggingface>
 
+#https://github.com/abhtft/HF_Learning.git
 
+venv\Scripts\activate
 
 python torch_test.py
 
@@ -52,6 +53,17 @@ python TorchVision_test.py
 #basic testing of HF
 python Learnings/text_generation_practice.py
 
-python Learnings/Image_Model_v1.py
+python Learnings/Image_Model_v1.py #no inferencing right now
+
+python Learnings/text_infer.py
+
+
+python Learnings/image_down_V1.py
+
+python Learnings/LLama_connect.py
+
+llama_v1
+
+python Learnings/llama_v1.py
 
 

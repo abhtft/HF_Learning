@@ -1,5 +1,5 @@
 import torch
-import torch.nn as nn
+import torch.nn as nn#most primary ann architecture
 import torch.optim as optim
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
@@ -52,6 +52,8 @@ def is_gpu_usable():
 
 gpu_usable, gpu_status = is_gpu_usable()
 
+
+
 if torch.cuda.is_available():
     gpu_name = torch.cuda.get_device_name(0)
     gpu_memory = torch.cuda.get_device_properties(0).total_memory / 1024**3
@@ -93,6 +95,8 @@ print("\n" + "=" * 70)
 
 
 # Define CNN Model for CIFAR-10 (3-channel colored images)
+
+
 class SimpleCNN(nn.Module):
     def __init__(self, num_classes=10):
         super(SimpleCNN, self).__init__()
@@ -132,6 +136,8 @@ class SimpleCNN(nn.Module):
         x = self.fc3(x)
         return x
 
+
+#data preprocessign and augementation.
 
 # Data loading function
 def get_data_loaders(batch_size=128, num_workers=2):
