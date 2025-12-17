@@ -1,6 +1,7 @@
 ## What is purpose of Agentic workflow.
 
-Non agent
+Non agentic
+
 
 ![alt text](image.png)
 

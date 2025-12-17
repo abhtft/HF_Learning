@@ -44,9 +44,7 @@ wheels/
 .ipynb_checkpoints
 
 # Model outputs and data
-*.png
-*.jpg
-*.jpeg
+
 *.pkl
 *.h5
 *.ckpt
