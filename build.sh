@@ -23,6 +23,21 @@ Author-email: transformers@huggingface.co
 License: Apache 2.0 License
 requires-python: >=3.8.0
 
+##
+
+(venv) D:\Github_Codes\Huggingface>pip show torch
+Name: torch
+Version: 2.9.1+cu130
+Summary: Tensors and Dynamic neural networks in Python with strong GPU acceleration
+Home-page: https://pytorch.org
+Author: 
+Author-email: PyTorch Team <packages@pytorch.org>
+License: BSD-3-Clause
+Location: D:\Github_Codes\Huggingface\venv\Lib\site-packages
+Requires: filelock, fsspec, jinja2, networkx, setuptools, sympy, typing-extensions
+Required-by: accelerate, torchaudio, torchvision
+
+
 
 Location: D:\Github_Codes\Huggingface\venv\Lib\site-packages
 

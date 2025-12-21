@@ -7,4 +7,8 @@ Location: (https://github.com/abhtft/HF_Learning.git) --Uploaded
 3.utility of low code along with major tool building via libraries..
 #how low code tool (like n8n) can help to learn alongwith the classical langraph approach.
 
+4.Agentic AI courrse complete
 
+5.System engineering overview complete
+
+6.

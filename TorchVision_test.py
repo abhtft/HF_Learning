@@ -31,6 +31,7 @@ device_gpu = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
 print(f"\nPyTorch version: {torch.__version__}")
 print(f"CUDA available: {torch.cuda.is_available()}")
 
+
 # Function to test if GPU is actually usable (not just detected)
 def is_gpu_usable():
     """Test if GPU can actually execute operations"""
@@ -186,6 +187,7 @@ def train_model(model, trainloader, device, num_epochs=10, verbose=True):
         epoch_start = time.time()
         running_loss = 0.0
         correct = 0
+        
         total = 0
         
         for batch_idx, (inputs, labels) in enumerate(trainloader):
